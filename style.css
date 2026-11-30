@@ -1,0 +1,228 @@
+/* Bodyweight Gym - style.css
+   Colors: cream page, green buttons and headings, coral for the active choice. */
+
+:root {
+  --paper: #f3ede0;    /* page background */
+  --card: #fffdf7;     /* cards and button text */
+  --ink: #1c1b19;      /* text, borders, shadows */
+  --green: #1f4d3a;    /* header, buttons, headings */
+  --coral: #d9480f;    /* active choice, highlights */
+  --tint: #f7f2e6;     /* light panels */
+  --muted: #5d5a52;    /* small, quiet text */
+  --radius: 6px;       /* one corner size for everything */
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* the script hides screens with this */
+hr { display: none; }
+
+body {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+/* Headings: tall, condensed "gym poster" letters */
+h1, h2, h3 {
+  margin: 0 0 0.5em;
+  font-family: Impact, "Arial Narrow Bold", "Haettenschweiler", sans-serif;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.5px;
+}
+h2 { font-size: 2rem; }
+h3 { font-size: 1.35rem; }
+h1, h2, h3 { color: var(--green); }
+header h1 { color: var(--card); }
+h2:focus { outline: none; }   /* the script moves focus here on each new screen */
+
+a { color: var(--green); font-weight: 700; text-underline-offset: 3px; }
+a:has(input) { text-decoration: none; }
+
+/* ---------- Header with the 6-step progress track ---------- */
+header {
+  padding: 28px 24px 22px;
+  margin-bottom: 26px;
+  background: var(--green);
+  color: var(--card);
+  border-bottom: 6px solid var(--coral);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2.8rem, 11vw, 4.6rem);
+  text-transform: uppercase;
+}
+header p { margin: 0 0 14px; max-width: 46ch; }
+
+header ol {
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  padding: 0;
+  margin: 20px 0 0;
+}
+header li { counter-increment: step; }
+header li a {
+  display: block;
+  padding-top: 8px;
+  border-top: 5px solid rgba(255, 255, 255, 0.3);   /* the unfinished bar */
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  color: #d6dfd3;
+}
+header li a::before { content: counter(step) ". "; }
+header li a:hover { color: var(--card); }
+header li a.current { border-top-color: var(--coral); color: var(--card); }
+
+/* ---------- Screens ---------- */
+[id^="screen-"] {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: 6px 6px 0 var(--ink);
+  padding: 26px;
+  margin-bottom: 28px;
+  animation: in 0.25s ease-out;   /* plays each time a screen is shown */
+}
+@keyframes in { from { opacity: 0; transform: translateY(8px); } }
+
+/* "Step 1 of 5" tag */
+[id^="screen-"] > p:first-child,
+[id^="screen-"] > section > p:first-child {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 2px 12px;
+  background: var(--tint);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+section + section { margin-top: 30px; padding-top: 22px; border-top: 2px solid var(--tint); }
+
+/* ---------- Buttons ---------- */
+input[type="button"] {
+  min-height: 48px;
+  margin: 4px 8px 4px 0;
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--card);
+  background: var(--green);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+input[type="button"]:hover { background: var(--ink); }
+input[type="button"]:active { transform: translateY(2px); }
+
+/* chosen option + the main action on a screen */
+input[type="button"].on,
+#screen-workout section:last-of-type input[type="button"],
+#screen-plan section > input[type="button"] {
+  color: var(--card);
+  background: var(--coral);
+}
+input[type="button"].on:hover,
+#screen-workout section:last-of-type input[type="button"]:hover,
+#screen-plan section > input[type="button"]:hover { background: #b83d0a; }
+
+header input[type="button"] { color: var(--card); background: transparent; border-color: var(--card); }
+header input[type="button"]:hover { color: var(--ink); background: var(--card); }
+
+a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+header :focus-visible { outline-color: var(--card); }
+
+/* ---------- Workout lessons ---------- */
+#plan h3 { display: inline-block; margin-top: 18px; border-bottom: 4px solid var(--coral); }
+
+details {
+  margin: 12px 0;
+  padding: 10px 16px;
+  background: var(--tint);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+}
+details[open] { background: var(--card); border-left: 8px solid var(--coral); }
+summary { min-height: 32px; cursor: pointer; }
+details ol { padding-left: 22px; }
+details p { margin: 10px 0 4px; }
+
+/* Stick-figure drawings */
+.drawing { margin: 12px 0 8px; }
+.drawing svg { display: block; width: 100%; max-width: 380px; background: var(--tint); border: 2px solid var(--ink); border-radius: var(--radius); }
+.drawing .floor { stroke: var(--ink); stroke-width: 2; }
+.drawing .prop { stroke: #8a8576; stroke-width: 4; fill: none; stroke-linecap: round; }
+.drawing .bone, .drawing .arm { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.drawing .arm { stroke: var(--coral); }
+.drawing circle { fill: var(--card); stroke: var(--ink); stroke-width: 4; }
+.drawing .cap { margin: 4px 0 0; font-size: 0.82rem; color: var(--muted); }
+
+/* ---------- Week plan ---------- */
+#screen-plan p:has(label) { margin: 8px 0; }
+#screen-plan label { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-weight: 700; }
+select {
+  flex: 0 1 62%;
+  min-height: 44px;
+  padding: 8px 10px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+}
+
+/* ---------- Progress ---------- */
+#progress > ul:first-of-type {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 0;
+}
+#progress > ul:first-of-type li {
+  display: flex;
+  flex-direction: column-reverse;   /* big number on top, label under it */
+  padding: 12px;
+  background: var(--tint);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+#progress > ul:first-of-type b { font: 400 2.4rem/1 Impact, "Arial Narrow Bold", sans-serif; }
+
+table { width: 100%; margin: 14px 0; border-collapse: collapse; }
+th { padding: 8px 10px; text-align: left; color: var(--card); background: var(--green); }
+td { padding: 9px 10px; border-bottom: 1px solid #d8cfba; }
+tr.today td { background: #f6e3d3; font-weight: 700; }
+
+.msg { margin: 10px 0 0; padding: 8px 12px; background: var(--tint); border-left: 6px solid var(--coral); font-weight: 700; }
+
+footer { max-width: 60ch; margin: 0 auto; padding: 10px 8px; text-align: center; font-size: 0.85rem; color: var(--muted); }
+
+/* ---------- Small screens and reduced motion ---------- */
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  header { padding: 22px 16px 18px; }
+  header li a { font-size: 0.68rem; }
+  [id^="screen-"] { padding: 18px; box-shadow: 4px 4px 0 var(--ink); }
+  #screen-plan label { flex-direction: column; align-items: stretch; gap: 4px; }
+  select { flex-basis: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [id^="screen-"] { animation: none; }
+  input[type="button"] { transition: none; }
+}

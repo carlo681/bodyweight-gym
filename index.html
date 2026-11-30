@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Free no-equipment workouts with a weekly plan and progress tracker." />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Bodyweight Gym: No Equipment Needed</title>
+  </head>
+  <body>
+    <header>
+      <h1>Bodyweight Gym</h1>
+      <p>
+        No equipment. No gym. Follow the steps and get a simple plan with
+        lessons.
+      </p>
+      <input type="button" value="Start over" />
+
+      <nav aria-label="Steps">
+      <ol>
+        <li><a href="#screen-gender">Choose profile</a></li>
+        <li><a href="#screen-level">Select level</a></li>
+        <li><a href="#screen-group">Pick muscle group</a></li>
+        <li><a href="#screen-workout">Follow workout</a></li>
+        <li><a href="#screen-plan">Plan your week</a></li>
+        <li><a href="#screen-progress">Progress</a></li>
+      </ol>
+      </nav>
+    </header>
+
+    <main>
+
+    <!-- SCREEN 1: GENDER -->
+    <div id="screen-gender" class="container">
+      <section>
+        <p>Step 1 of 5</p>
+        <h2>Welcome!</h2>
+        <p>
+          You showed up today, and that already counts. Let's make it a great
+          one.
+        </p>
+        <h3>First, tell us about you</h3>
+        <input type="button" value="Female" />
+        <input type="button" value="Male" />
+        <input type="button" value="Prefer not to say" />
+        <p>
+          Female: extra glute work and gentler push-ups. Male: tougher push-ups
+          and jump moves. Prefer not to say: a balanced plan.
+        </p>
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- SCREEN 2: LEVEL -->
+    <div id="screen-level">
+      <section>
+        <p>Step 2 of 5</p>
+        <h2>How hard do you want to go today?</h2>
+        <input type="button" value="Beginner" />
+        <input type="button" value="Medium" />
+        <input type="button" value="Hard" />
+        <p>
+          Beginner: new or coming back. Medium: you move a few times a week.
+          Hard: you feel strong.
+        </p>
+        <a href="#screen-gender">← Back</a>
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- SCREEN 3: MUSCLE GROUP -->
+    <div id="screen-group">
+      <section>
+        <p>Step 3 of 5</p>
+        <h2>Which muscles do you want to train?</h2>
+        <a href="#chest"><input type="button" value="Chest" /></a>
+        <a href="#back"><input type="button" value="Back" /></a>
+        <a href="#shoulders"><input type="button" value="Shoulders" /></a>
+        <a href="#arms"><input type="button" value="Arms" /></a>
+        <a href="#core"><input type="button" value="Core (belly)" /></a>
+        <a href="#legs"><input type="button" value="Legs and glutes" /></a>
+        <br />
+        <a href="#screen-level">← Back</a>
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- SCREEN 4: WORKOUT -->
+    <div id="screen-workout">
+      <p>Step 4 of 5</p>
+
+      <section>
+        <h2>Your workout</h2>
+        <p>Example (Beginner): 2 sets × 8 reps · hold 20 sec · rest 60 sec</p>
+        <input type="button" value="Start rest timer" />
+      </section>
+
+      <section id="warmup">
+        <h2>Warm up first (3 minutes)</h2>
+        <p>
+          A warm body moves better and feels safer. Do each one for 30 seconds
+          before your workout.
+        </p>
+        <ul>
+          <li>March in place and swing your arms</li>
+          <li>Arm circles, small then big</li>
+          <li>Hip circles, slow and wide</li>
+          <li>Bodyweight squats, easy speed</li>
+          <li>Leg swings, front to back, each leg</li>
+        </ul>
+      </section>
+
+      <section id="plan">
+        <h2>Workouts</h2>
+        <p>
+          Click a move to open the lesson. Rest between sets as shown in your
+          effort level.
+        </p>
+
+        <!-- CHEST -->
+        <div>
+          <h3 id="chest">Chest workout</h3>
+          <details open>
+            <summary><b>1. Push-up</b></summary>
+            <ol>
+              <li>
+                Start in a plank. Put your hands a little wider than your
+                shoulders.
+              </li>
+              <li>Keep your body in a straight line from head to heels.</li>
+              <li>Bend your elbows and lower your chest toward the floor.</li>
+              <li>Push the floor away until your arms are straight.</li>
+            </ol>
+            <p><b>Tip:</b> Too hard? Put your knees on the floor.</p>
+          </details>
+          <details>
+            <summary><b>2. Knee push-up</b> (female plan)</summary>
+            <ol>
+              <li>
+                Kneel on the floor and put your hands a little wider than your
+                shoulders.
+              </li>
+              <li>
+                Walk your hands forward until your body is straight from head to
+                knees.
+              </li>
+              <li>Bend your elbows and lower your chest toward the floor.</li>
+              <li>Push back up.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Keep a straight line from your head to your knees.
+            </p>
+          </details>
+          <details>
+            <summary><b>3. Wide push-up</b> (male / balanced plan)</summary>
+            <ol>
+              <li>Start in a plank with your hands wider than usual.</li>
+              <li>Lower your chest slowly toward the floor.</li>
+              <li>Stop when your chest is just above the floor.</li>
+              <li>Push back up to the start.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Do not let your elbows flare out to the side too much.
+            </p>
+          </details>
+          <details>
+            <summary><b>4. Incline push-up</b></summary>
+            <ol>
+              <li>Put your hands on a strong table or sofa.</li>
+              <li>Walk your feet back until your body is straight.</li>
+              <li>Lower your chest to the edge.</li>
+              <li>Push back up.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> A higher surface makes it easier. A lower surface
+              makes it harder.
+            </p>
+          </details>
+        </div>
+
+        <!-- BACK -->
+        <div>
+          <h3 id="back">Back workout</h3>
+          <details>
+            <summary><b>1. Superman</b></summary>
+            <ol>
+              <li>Lie face down with your arms stretched in front of you.</li>
+              <li>Lift your arms, chest, and legs a little off the floor.</li>
+              <li>Hold for 2 seconds and squeeze your back.</li>
+              <li>Lower slowly.</li>
+            </ol>
+            <p><b>Tip:</b> Look at the floor so your neck stays relaxed.</p>
+          </details>
+          <details>
+            <summary><b>2. Reverse snow angel</b></summary>
+            <ol>
+              <li>Lie face down with your arms by your sides, palms down.</li>
+              <li>Lift your chest a little off the floor.</li>
+              <li>Sweep your arms in a wide arc up over your head.</li>
+              <li>Sweep them back down to your sides.</li>
+            </ol>
+            <p><b>Tip:</b> Move slowly. Do not rush the arm swing.</p>
+          </details>
+          <details>
+            <summary><b>3. Bird dog</b> (each side)</summary>
+            <ol>
+              <li>Get on your hands and knees.</li>
+              <li>Reach your right arm forward and your left leg back.</li>
+              <li>Hold for 2 seconds. Keep your hips level.</li>
+              <li>Come back and switch sides.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Pretend a cup of water is on your back. Do not spill
+              it.
+            </p>
+          </details>
+        </div>
+
+        <!-- SHOULDERS -->
+        <div>
+          <h3 id="shoulders">Shoulders workout</h3>
+          <details>
+            <summary><b>1. Pike push-up</b></summary>
+            <ol>
+              <li>
+                Put your hands and feet on the floor with your hips high. Your
+                body looks like an upside-down V.
+              </li>
+              <li>
+                Bend your elbows and lower the top of your head toward the
+                floor.
+              </li>
+              <li>Push the floor away to go back up.</li>
+            </ol>
+            <p><b>Tip:</b> Bend your knees a little if it feels too hard.</p>
+          </details>
+          <details>
+            <summary><b>2. Plank shoulder tap</b> (each side)</summary>
+            <ol>
+              <li>Start in a straight-arm plank.</li>
+              <li>Lift your right hand and tap your left shoulder.</li>
+              <li>Put your hand back down.</li>
+              <li>Switch hands. Keep your hips still.</li>
+            </ol>
+            <p><b>Tip:</b> Spread your feet wide to stay steady.</p>
+          </details>
+          <details>
+            <summary><b>3. Arm circles</b> (circles each way)</summary>
+            <ol>
+              <li>Stand tall with your arms out to the sides.</li>
+              <li>Make small circles forward.</li>
+              <li>Then make small circles backward.</li>
+              <li>Keep your arms at shoulder height.</li>
+            </ol>
+            <p><b>Tip:</b> Keep your shoulders down, away from your ears.</p>
+          </details>
+        </div>
+
+        <!-- ARMS -->
+        <div>
+          <h3 id="arms">Arms workout</h3>
+          <details>
+            <summary><b>1. Chair dip</b></summary>
+            <ol>
+              <li>
+                Sit on the edge of a chair. Put your hands next to your hips.
+              </li>
+              <li>Slide your hips off the chair with your knees bent.</li>
+              <li>Bend your elbows to lower your body.</li>
+              <li>Push through your hands to stand up tall again.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Use a strong chair. Put it against a wall so it cannot
+              slide.
+            </p>
+          </details>
+          <details>
+            <summary><b>2. Close-grip knee push-up</b> (female plan)</summary>
+            <ol>
+              <li>Kneel and put your hands close together under your chest.</li>
+              <li>Keep your body straight from head to knees.</li>
+              <li>Lower your chest toward your hands.</li>
+              <li>Push back up.</li>
+            </ol>
+            <p><b>Tip:</b> Keep your elbows close to your body.</p>
+          </details>
+          <details>
+            <summary>
+              <b>3. Close-grip push-up</b> (male / balanced plan)
+            </summary>
+            <ol>
+              <li>
+                Start in a plank with your hands close together under your
+                chest.
+              </li>
+              <li>Keep your elbows close to your body.</li>
+              <li>Lower your chest toward your hands.</li>
+              <li>Push back up.</li>
+            </ol>
+            <p><b>Tip:</b> Too hard? Put your knees on the floor.</p>
+          </details>
+          <details>
+            <summary><b>4. Plank up-down</b> (each side)</summary>
+            <ol>
+              <li>Start on your forearms in a plank.</li>
+              <li>Push up onto your right hand, then your left hand.</li>
+              <li>Lower back down to your forearms, one arm at a time.</li>
+              <li>Next round, start with the other arm.</li>
+            </ol>
+            <p><b>Tip:</b> Move slowly and keep your hips from rocking.</p>
+          </details>
+        </div>
+
+        <!-- CORE -->
+        <div>
+          <h3 id="core">Core (belly) workout</h3>
+          <details>
+            <summary><b>1. Plank</b> (hold)</summary>
+            <ol>
+              <li>
+                Put your forearms on the floor with elbows under your shoulders.
+              </li>
+              <li>Step your feet back so your body is straight.</li>
+              <li>Squeeze your belly and your bottom.</li>
+              <li>Hold and keep breathing.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Do not let your hips sag. Squeeze your belly and
+              glutes.
+            </p>
+          </details>
+          <details>
+            <summary><b>2. Dead bug</b> (each side)</summary>
+            <ol>
+              <li>
+                Lie on your back with your arms up and your knees over your
+                hips.
+              </li>
+              <li>
+                Slowly lower your right arm and left leg toward the floor.
+              </li>
+              <li>Come back to the start.</li>
+              <li>Switch sides.</li>
+            </ol>
+            <p><b>Tip:</b> Keep your lower back pressed to the floor.</p>
+          </details>
+          <details>
+            <summary><b>3. Bicycle crunch</b> (each side)</summary>
+            <ol>
+              <li>Lie on your back with your hands behind your head.</li>
+              <li>Bring your right elbow toward your left knee.</li>
+              <li>Switch sides, like pedaling a bike.</li>
+              <li>Go slowly and keep your belly tight.</li>
+            </ol>
+            <p><b>Tip:</b> Do not pull on your neck. Lead with your chest.</p>
+          </details>
+        </div>
+
+        <!-- LEGS -->
+        <div>
+          <h3 id="legs">Legs and glutes workout</h3>
+          <details>
+            <summary><b>1. Squat</b></summary>
+            <ol>
+              <li>Stand with your feet about shoulder-width apart.</li>
+              <li>Push your hips back like you are sitting in a chair.</li>
+              <li>Go down until your thighs are close to flat.</li>
+              <li>Push through your heels to stand up.</li>
+            </ol>
+            <p><b>Tip:</b> Keep your heels on the floor and your chest up.</p>
+          </details>
+          <details>
+            <summary><b>2. Reverse lunge</b> (each side)</summary>
+            <ol>
+              <li>Stand tall with your feet together.</li>
+              <li>Step your right foot back.</li>
+              <li>Lower until both knees are bent.</li>
+              <li>Push through your front heel to stand. Switch legs.</li>
+            </ol>
+            <p><b>Tip:</b> Hold a wall or chair for balance if you need it.</p>
+          </details>
+          <details>
+            <summary><b>3. Donkey kick</b> (each side, female plan)</summary>
+            <ol>
+              <li>Get on your hands and knees.</li>
+              <li>
+                Keep your knee bent and lift your right foot toward the ceiling.
+              </li>
+              <li>Squeeze your bottom at the top.</li>
+              <li>Lower slowly. Finish all reps, then switch legs.</li>
+            </ol>
+            <p><b>Tip:</b> Keep your hips level. Do not twist.</p>
+          </details>
+          <details>
+            <summary><b>4. Jump squat</b> (male plan)</summary>
+            <ol>
+              <li>Stand with your feet shoulder-width apart.</li>
+              <li>Squat down, then jump up.</li>
+              <li>Land softly on your toes, then your heels.</li>
+              <li>Go right into the next squat.</li>
+            </ol>
+            <p>
+              <b>Tip:</b> Land softly with your knees bent. Too hard? Do normal
+              squats.
+            </p>
+          </details>
+          <details>
+            <summary><b>5. Glute bridge</b></summary>
+            <ol>
+              <li>Lie on your back with your knees bent and feet flat.</li>
+              <li>Push through your heels to lift your hips.</li>
+              <li>Make a straight line from your shoulders to your knees.</li>
+              <li>Lower slowly.</li>
+            </ol>
+            <p><b>Tip:</b> Squeeze your bottom at the top for 1 second.</p>
+          </details>
+        </div>
+      </section>
+
+      <section>
+        <input type="button" value="Finish workout" />
+        <a href="#screen-group">← Choose another muscle</a>
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- SCREEN 5: PLAN YOUR WEEK -->
+    <div id="screen-plan">
+      <section>
+        <p>Step 5 of 5</p>
+        <h2>Nice work. Now plan your week</h2>
+        <p>
+          Choose what to train each day, like back day on Monday. Add at least
+          one rest day.
+        </p>
+
+        <p>
+          <label
+            >Monday:
+            <select>
+              <option>Rest day</option>
+              <option>Chest day</option>
+              <option>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option selected>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Tuesday:
+            <select>
+              <option>Rest day</option>
+              <option selected>Chest day</option>
+              <option>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Wednesday:
+            <select>
+              <option selected>Rest day</option>
+              <option>Chest day</option>
+              <option>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Thursday:
+            <select>
+              <option>Rest day</option>
+              <option>Chest day</option>
+              <option selected>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Friday:
+            <select>
+              <option>Rest day</option>
+              <option>Chest day</option>
+              <option>Back day</option>
+              <option selected>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Saturday:
+            <select>
+              <option>Rest day</option>
+              <option>Chest day</option>
+              <option>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option selected>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <p>
+          <label
+            >Sunday:
+            <select>
+              <option selected>Rest day</option>
+              <option>Chest day</option>
+              <option>Back day</option>
+              <option>Shoulders day</option>
+              <option>Arms day</option>
+              <option>Core day</option>
+              <option>Legs and glutes day</option>
+            </select></label
+          >
+        </p>
+
+        <input type="button" value="Save my plan" />
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- SCREEN 6: PROGRESS -->
+    <div id="screen-progress">
+      <section id="progress">
+        <h2>Your progress</h2>
+        <ul>
+          <li>Workouts done <b>0</b></li>
+          <li>This week <b>0</b></li>
+          <li>Day streak <b>0</b></li>
+        </ul>
+        <h3>Recent workouts</h3>
+        <ul>
+          <li>No workouts yet. Finish your first one to see it here!</li>
+        </ul>
+        <a href="#screen-group"
+          ><input type="button" value="Train another muscle"
+        /></a>
+      </section>
+
+      <section id="schedule">
+        <h2>Your week plan</h2>
+        <p>Today: Chest day</p>
+        <input type="button" value="Start today's workout" />
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Plan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Legs and glutes day</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>Chest day</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>Rest day</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>Back day</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Shoulders day</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>Core day</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td>Rest day</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Tip: add at least one rest day. Rest helps your muscles recover and
+          grow.
+        </p>
+        <a href="#screen-plan"
+          ><input type="button" value="Change my plan"
+        /></a>
+      </section>
+
+      <section id="tips">
+        <h2>Good to know</h2>
+        <h3>Form first</h3>
+        <p>Slow and clean reps are better than fast and messy ones.</p>
+        <h3>Breathe</h3>
+        <p>Breathe out when you push or lift. Breathe in when you go back.</p>
+        <h3>Rest days</h3>
+        <p>
+          Muscles grow while you rest. Give a muscle group a day off between
+          workouts.
+        </p>
+        <h3>Listen to your body</h3>
+        <p>Hard work is okay. Sharp pain is not. Stop if something hurts.</p>
+      </section>
+    </div>
+
+    </main>
+
+    <footer>
+      <p>
+        The WHO suggests adults aim for at least 150 minutes of moderate
+        activity a week. If you have health concerns or an injury, ask a doctor
+        before you start.
+      </p>
+    </footer>
+        <script src="script.js"></script>
+  </body>
+</html>
